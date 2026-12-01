@@ -1253,3 +1253,10 @@ section[id] {
     letter-spacing: 1px;
     text-shadow: 0 2px 10px rgba(217, 149, 91, 0.4);
 }
+
+
+.video-frame {
+  object-fit: cover;        /* fills the box, crops a little if needed */
+  background: var(--chocolate-deep);
+  border-radius: var(--radius);
+}
