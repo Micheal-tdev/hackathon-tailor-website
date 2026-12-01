@@ -1,17 +1,292 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ikay Stitches</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ikay Stitches | Elegance &amp; Royalty</title>
+  <meta name="description" content="Made-to-measure Nigerian tailoring by Ikay Stitches. Tell us what you want to wear and book a fitting on WhatsApp.">
+  <meta name="theme-color" content="#4a1f14">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="header">
-    <div class="header-container">
-      <div class="logo-div"><h1>ikay stitches</h1></div>
-      <div class="nav-links">
-        
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.75"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="10" r="1.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 17l5-4 4 3 3-2 6 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 8.5v7l6-3.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.800 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="9.500" r="2.500" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  </svg>
+
+  <!-- Header -->
+  <header class="site-header on-dark">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ikay Stitches, home">
+        <img src="assets/img/logo-white.png" alt="Ikay Stitches" width="779" height="191">
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open menu">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span></label>
+
+      <nav class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#fabrics">Fabrics</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+        <a class="btn btn--wa nav-cta" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20to%20book%20a%20fitting." target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+          Book on WhatsApp
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--wa" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20to%20book%20a%20fitting." target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+          Book on WhatsApp
+        </a>
       </div>
     </div>
   </header>
-</body>
-</html>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero on-dark" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Elegance &amp; Royalty</p>
+          <h1>Made to your measure, <em>sewn with care.</em></h1>
+          <p class="lead">Native wear and corporate wear, tailored to fit you. Tell us what you need on WhatsApp and we will take it from there.</p>
+          <div class="btn-row">
+            <a class="btn btn--wa" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20to%20book%20a%20fitting." target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+              Book on WhatsApp
+            </a>
+            <a class="btn btn--ghost" href="#fabrics">Browse our fabrics</a>
+          </div>
+        </div>
+        <div class="ph hero-media" role="img" aria-label="Photo placeholder: hero image">
+          <svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>
+          [Hero photo]
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick links -->
+    <div class="categories">
+      <div class="container">
+        <ul class="cat-list">
+          <li><a class="cat" href="#services">Native Wear <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="cat" href="#services">Corporate Wear <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="cat" href="#services">Occasion Wear <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Intro -->
+    <section class="section section--flush on-light" style="margin-top:-2.5rem;padding-top:calc(var(--space-section) + 2.5rem)">
+      <div class="container">
+        <div class="intro">
+          <h2>Clothes that fit you and the occasion.</h2>
+          <p>Send us a photo or an idea, and we will sew it to your measurements. It all starts with a message.</p>
+          <div class="btn-row btn-row--center">
+            <a class="btn btn--wa" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%20have%20an%20idea%20I%27d%20like%20to%20sew." target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+              Chat with us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section on-dark" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>What we make</h2>
+          <p>[Short line about services, to be confirmed with the tailor]</p>
+        </div>
+        <div class="card-grid card-grid--3">
+          <article class="service">
+            <div>
+              <h3>Native Wear</h3>
+              <p>[Description]</p>
+            </div>
+            <div class="service-foot">
+              <span class="price">[Price on request]</span>
+              <a class="btn btn--wa-outline" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20to%20order%20native%20wear." target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+                Order
+              </a>
+            </div>
+          </article>
+          <article class="service">
+            <div>
+              <h3>Corporate Wear</h3>
+              <p>[Description]</p>
+            </div>
+            <div class="service-foot">
+              <span class="price">[Price on request]</span>
+              <a class="btn btn--wa-outline" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20to%20order%20corporate%20wear." target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+                Order
+              </a>
+            </div>
+          </article>
+          <article class="service">
+            <div>
+              <h3>Occasion Wear</h3>
+              <p>[Description]</p>
+            </div>
+            <div class="service-foot">
+              <span class="price">[Price on request]</span>
+              <a class="btn btn--wa-outline" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20to%20order%20occasion%20wear." target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+                Order
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section on-light" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <h2>Our work</h2>
+          <p>See a style you like? Message us about it.</p>
+        </div>
+        <div class="card-grid card-grid--3">
+          <article class="tile">
+            <div class="ph" role="img" aria-label="Photo placeholder">
+              <svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>
+              [Photo]
+            </div>
+            <div class="tile-body">
+              <h3>[Style name]</h3>
+              <a class="btn btn--wa-outline" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20a%20style%20like%20the%20one%20on%20your%20website." target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+                Ask about this
+              </a>
+            </div>
+          </article>
+          <article class="tile">
+            <div class="ph" role="img" aria-label="Photo placeholder">
+              <svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>
+              [Photo]
+            </div>
+            <div class="tile-body">
+              <h3>[Style name]</h3>
+              <a class="btn btn--wa-outline" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20a%20style%20like%20the%20one%20on%20your%20website." target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+                Ask about this
+              </a>
+            </div>
+          </article>
+          <article class="tile">
+            <div class="ph" role="img" aria-label="Photo placeholder">
+              <svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>
+              [Photo]
+            </div>
+            <div class="tile-body">
+              <h3>[Style name]</h3>
+              <a class="btn btn--wa-outline" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20a%20style%20like%20the%20one%20on%20your%20website." target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+                Ask about this
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About the tailor -->
+    <section class="section on-dark" id="about">
+      <div class="container">
+        <div class="split">
+          <div class="ph split-media" style="aspect-ratio:4/5" role="img" aria-label="Photo placeholder: the tailor">
+            <svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>
+            [Photo of the tailor]
+          </div>
+          <div>
+            <p class="eyebrow">[Owner name, title]</p>
+            <h2>Meet the tailor</h2>
+            <p>[A few lines about the tailor and the brand, in their own words]</p>
+            <a class="btn btn--wa" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20to%20talk%20about%20an%20outfit." target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+              Talk to us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section class="section on-light" id="video">
+      <div class="container">
+        <div class="split split--reverse">
+          <div class="ph video-frame split-media" role="img" aria-label="Video placeholder">
+            <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
+            [Video]
+          </div>
+          <div>
+            <h2>See how it is made</h2>
+            <p>[Short line about the video]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fabrics -->
+    <section class="section on-dark" id="fabrics">
+      <div class="container">
+        <div class="section-head">
+          <h2>Fabrics</h2>
+          <p>[Short line about the fabrics available]</p>
+        </div>
+        <div class="fabric-grid">
+          <article class="fabric">
+            <div class="ph" role="img" aria-label="Photo placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Photo]</div>
+            <div class="fabric-body"><h3>[Fabric]</h3><p>[Detail]</p></div>
+          </article>
+          <article class="fabric">
+            <div class="ph" role="img" aria-label="Photo placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Photo]</div>
+            <div class="fabric-body"><h3>[Fabric]</h3><p>[Detail]</p></div>
+          </article>
+          <article class="fabric">
+            <div class="ph" role="img" aria-label="Photo placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Photo]</div>
+            <div class="fabric-body"><h3>[Fabric]</h3><p>[Detail]</p></div>
+          </article>
+          <article class="fabric">
+            <div class="ph" role="img" aria-label="Photo placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Photo]</div>
+            <div class="fabric-body"><h3>[Fabric]</h3><p>[Detail]</p></div>
+          </article>
+        </div>
+        <div class="section-cta">
+          <a class="btn btn--wa" href="https://wa.me/?text=Hello%20Ikay%20Stitches%2C%20please%20send%20me%20your%20available%20fabrics." target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
+            Ask for fabrics
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer messages -->
+    <section class="section on-light" id="customers">
+      <div class="container">
+        <div class="section-head">
+          <h2>Messages from customers</h2>
+          <p>[Real WhatsApp screenshots, added with each customer's permission]</p>
+        </div>
+        <div class="proof-grid">
+          <div class="ph" role="img" aria-label="Screenshot placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Screenshot]</div>
+          <div class="ph" role="img" aria-label="Screenshot placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Screenshot]</div>
+          <div class="ph" role="img" aria-label="Screenshot placeholder"><svg class="icon"
