@@ -1329,3 +1329,24 @@ section[id] {
     height: 1.125rem;
   }
 }
+
+/* Photos fill their boxes and crop to fit */
+.fabric .ph,
+.tile .ph,
+.hero-media,
+.split-media {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+}
+
+.fabric .ph img,
+.tile .ph img,
+.hero-media img,
+.split-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
