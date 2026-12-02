@@ -6,8 +6,6 @@
   <title>Ikay Stitches | Elegance &amp; Royalty</title>
   <meta name="description" content="Made-to-measure Nigerian tailoring by Ikay Stitches. Tell us what you want to wear and book a fitting on WhatsApp.">
   <meta name="theme-color" content="#4a1f14">
-  <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/png" href="Logo-main.png">
   <link rel="apple-touch-icon" href="Logo-main.png">
@@ -162,6 +160,7 @@
       </div>
     </section>
 
+    
         <!-- Gallery -->
     <section class="section on-light" id="gallery">
       <div class="container">
@@ -236,12 +235,12 @@ Every piece is approached with care, creativity and attention to detail, from th
     <section class="section on-light" id="video">
       <div class="container">
         <div class="split split--reverse">
-         <video class="video-frame split-media" controls playsinline preload="metadata" poster="assets/img/video-poster.jpg">
+         <video class="video-frame split-media" controls playsinline preload="metadata">
   <source src="video.mp4" type="video/mp4">
   Your browser does not support video.
 </video>
           <div>
-            <h2>See how it is made</h2>
+            <h2>See the finished piece</h2>
             <p>A closer look at our white kaftan.</p>
           </div>
         </div>
@@ -257,19 +256,27 @@ Every piece is approached with care, creativity and attention to detail, from th
         </div>
         <div class="fabric-grid">
       <article class="fabric">
-        <div class="ph" role="img" aria-label="Photo placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Photo]</div>
+        <div class="ph" role="img" aria-label="Photo placeholder">
+          <img src="tesil.jpg" alt="a picture of tesil fabric">
+        </div>
         <div class="fabric-body"><h3>Tesil</h3></div>
       </article>
       <article class="fabric">
-        <div class="ph" role="img" aria-label="Photo placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Photo]</div>
+        <div class="ph" role="img" aria-label="Photo placeholder">
+          <img src="cashmere.jpg" alt="a picture of cashmere fabric">
+        </div>
         <div class="fabric-body"><h3>Cashmere</h3></div>
       </article>
       <article class="fabric">
-        <div class="ph" role="img" aria-label="Photo placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Photo]</div>
+        <div class="ph" role="img" aria-label="Photo placeholder">
+          <img src="jonkoso.jpg" alt="a picture of jonkoso fabric">
+        </div>
         <div class="fabric-body"><h3>Jonkoso</h3></div>
       </article>
       <article class="fabric">
-        <div class="ph" role="img" aria-label="Photo placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Photo]</div>
+        <div class="ph" role="img" aria-label="Photo placeholder">
+          <img src="vintage.jpg" alt="a vintage fabric">
+        </div>
         <div class="fabric-body"><h3>Vintage</h3></div>
       </article>
 
@@ -279,21 +286,6 @@ Every piece is approached with care, creativity and attention to detail, from th
             <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
             Ask for fabrics
           </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Customer messages -->
-    <section class="section on-light" id="customers">
-      <div class="container">
-        <div class="section-head">
-          <h2>Messages from customers</h2>
-          <p>[Real WhatsApp screenshots, added with each customer's permission]</p>
-        </div>
-        <div class="proof-grid">
-          <div class="ph" role="img" aria-label="Screenshot placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Screenshot]</div>
-          <div class="ph" role="img" aria-label="Screenshot placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Screenshot]</div>
-          <div class="ph" role="img" aria-label="Screenshot placeholder"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>[Screenshot]</div>
         </div>
       </div>
     </section>
@@ -328,11 +320,11 @@ Every piece is approached with care, creativity and attention to detail, from th
         <form class="form" action="https://wa.me/2348101596149" method="get" target="_blank">
           <div class="field">
             <label for="f-name">Your name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Micheal Carrick">
           </div>
           <div class="field">
             <label for="f-phone">Phone number</label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="0801234567">
           </div>
           <div class="field">
             <label for="f-type">What do you need?</label>
@@ -363,6 +355,7 @@ Every piece is approached with care, creativity and attention to detail, from th
       </div>
     </section>
 
+    
         <!-- FAQ -->
     <section class="section on-dark" id="faq">
       <div class="container">
@@ -397,16 +390,15 @@ Every piece is approached with care, creativity and attention to detail, from th
           <h2>Visit the shop</h2>
         </div>
         <div class="shop">
-          <div class="ph map" role="img" aria-label="Map placeholder">
-            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
-            [Google Map]
+          <div class="map">
+            <iframe title="Map to the Ikay Stitches shop" src="https://www.google.com/maps?q=8.9442611,7.549097&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
           </div>
           <dl class="info">
             <div><dt>Address</dt><dd>Block Industry, Kurudu, Abuja</dd></div>
             <div><dt>Hours</dt><dd>Monday to Saturday, 9am to 5pm</dd></div>
             <div><dt>Phone</dt><dd><a href="tel:+2349121242936">+234 912 124 2936</a></dd></div>
             <div class="btn-row">
-              <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Block+Industry+Kurudu+Abuja" target="_blank" rel="noopener">Get directions</a>
+              <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=8.9442611,7.549097" target="_blank" rel="noopener">Get directions</a>
             </div>
           </dl>
         </div>
@@ -462,14 +454,7 @@ Every piece is approached with care, creativity and attention to detail, from th
     </div>
   </footer>
 
-  <!-- Phones: sticky bar. Larger screens: round button. -->
-  <div class="sticky-cta">
-    <a class="btn btn--wa" href="https://wa.me/2348101596149?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20to%20book%20a%20fitting." target="_blank" rel="noopener">
-      <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
-      Book on WhatsApp
-    </a>
-  </div>
-  
+  <!-- Larger screens: round WhatsApp button -->
   <a class="fab" href="https://wa.me/2348101596149?text=Hello%20Ikay%20Stitches%2C%20I%27d%20like%20to%20book%20a%20fitting." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
     <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
   </a>

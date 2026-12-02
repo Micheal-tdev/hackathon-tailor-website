@@ -116,8 +116,6 @@ body {
   font-size: 1rem;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  /* room for the sticky WhatsApp bar on phones */
-  padding-bottom: calc(5rem + env(safe-area-inset-bottom));
 }
 
 img,
@@ -258,6 +256,7 @@ section[id] {
   fill: none;
   opacity: 0.8;
 }
+
 
 
 /* 5. Buttons -------------------------------------------------------------- */
@@ -521,6 +520,7 @@ section[id] {
   max-width: none;       /* let the header use the full screen width */
   padding-inline: 1.25rem;  /* smaller number = closer to the edge */
 }
+
 
 /* 7. Hero and category links ---------------------------------------------- */
 
@@ -927,6 +927,7 @@ section[id] {
 }
 
 
+
 /* 10. Booking form, FAQ, shop --------------------------------------------- */
 
 .form {
@@ -1195,36 +1196,14 @@ section[id] {
 }
 
 
-/* 12. Sticky WhatsApp bar (phones) and floating button (desktop) ---------- */
 
-.sticky-cta {
-  position: fixed;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  z-index: 60;
-  padding: 0.75rem var(--gutter) calc(0.75rem + env(safe-area-inset-bottom));
-  background: var(--chocolate);
-  border-top: 1px solid rgba(251, 246, 240, 0.18);
-}
-
-.sticky-cta .btn {
-  width: 100%;
-}
+/* 12. Floating WhatsApp button (tablet and desktop) ----------------------- */
 
 .fab {
   display: none;
 }
 
 @media (min-width: 48rem) {
-  body {
-    padding-bottom: 0;
-  }
-
-  .sticky-cta {
-    display: none;
-  }
-
   
 
   .fab:hover {
@@ -1293,4 +1272,60 @@ section[id] {
   fill: currentColor;
   width: 1.125rem;
   height: 1.125rem;
+}
+
+/* ==========================================================================
+   Phones only (under 768px): slightly zoomed out, smaller buttons and cards
+   ========================================================================== */
+@media (max-width: 47.99rem) {
+  /* everything is in rem, so this scales the whole page down a little */
+  html {
+    font-size: 14.5px;
+  }
+
+  /* smaller buttons */
+  .btn {
+    min-height: 2.5rem;
+    padding: 0.6rem 1.25rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+  }
+
+  .btn--wa-outline {
+    min-height: 2.25rem;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.6875rem;
+  }
+
+  .btn-row {
+    gap: 0.75rem;
+  }
+
+  .btn-row .btn {
+    flex: 1 1 13rem;
+  }
+
+  .form-submit .btn {
+    width: auto;
+  }
+
+  /* smaller three cards under the hero */
+  .categories {
+    margin-top: -1.75rem;
+  }
+
+  .cat-list {
+    gap: 0.5rem;
+  }
+
+  .cat {
+    min-height: 3.25rem;
+    padding: 0.7rem 1rem;
+    font-size: 0.875rem;
+  }
+
+  .cat .icon {
+    width: 1.125rem;
+    height: 1.125rem;
+  }
 }
