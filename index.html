@@ -320,15 +320,15 @@ Every piece is approached with care, creativity and attention to detail, from th
         <form class="form" action="https://wa.me/2348101596149" method="get" target="_blank">
           <div class="field">
             <label for="f-name">Your name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Micheal Carrick">
+            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Micheal Carrick" class="name">
           </div>
           <div class="field">
             <label for="f-phone">Phone number</label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="0801234567">
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="0801234567" class="number">
           </div>
           <div class="field">
             <label for="f-type">What do you need?</label>
-            <select id="f-type" name="type" required>
+            <select id="f-type" name="type" required class="type">
               <option value="">Choose one</option>
               <option>Native wear</option>
               <option>Corporate wear</option>
@@ -338,16 +338,16 @@ Every piece is approached with care, creativity and attention to detail, from th
           </div>
           <div class="field">
             <label for="f-date">When do you need it?</label>
-            <input id="f-date" name="date" type="date">
+            <input id="f-date" name="date" type="date" class="date">
           </div>
           <div class="field field--full">
             <label for="f-text">Your message</label>
-            <textarea id="f-text" name="text" rows="4" required>Hello Ikay Stitches, I'd like to book a fitting.</textarea>
+            <textarea id="f-text" name="text" rows="4" required class="message">Hello Ikay Stitches, I'd like to book a fitting.</textarea>
           </div>
           <div class="form-submit">
-            <button class="btn btn--wa" type="submit">
+            <button class="btn btn--wa" type="submit" onclick="sendwhatsapp();">
               <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
-              Send on WhatsApp
+              Send Via WhatsApp
             </button>
             <p class="form-note">This opens WhatsApp so you can send your message.</p>
           </div>
