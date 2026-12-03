@@ -7,7 +7,7 @@ function sendwhatsapp() {
   let date = document.querySelector('.date').value;
   let message = document.querySelector('.message').value;
 
-  let url = 'http://wa.me/' + phonenumber + '?text=' 
+  let url = 'https://wa.me/' + phonenumber + '?text=' 
   +'*Name :* ' +name+'%0a%0a'
   +'*Number :* ' +number+'%0a%0a'
   +'*Type :* ' +type+'%0a%0a'
@@ -16,3 +16,9 @@ function sendwhatsapp() {
 
   window.open(url, '_blank').focus();
 }
+
+document.querySelector('.form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  sendwhatsapp();
+});
+
