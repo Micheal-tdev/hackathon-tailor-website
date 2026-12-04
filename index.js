@@ -1,24 +1,25 @@
 function sendwhatsapp() {
-  let phonenumber = '+2349121242936'
+  const phonenumber = '2348101596149';
 
-  let name = document.querySelector('.name').value;
-  let number = document.querySelector('.number').value;
-  let type = document.querySelector('.type').value;
-  let date = document.querySelector('.date').value;
-  let message = document.querySelector('.message').value;
+  const name = document.querySelector('.name').value.trim();
+  const number = document.querySelector('.number').value.trim();
+  const type = document.querySelector('.type').value;
+  const date = document.querySelector('.date').value || 'Not sure yet';
+  const message = document.querySelector('.message').value.trim();
 
-  let url = 'https://wa.me/' + phonenumber + '?text=' 
-  +'*Name :* ' +name+'%0a%0a'
-  +'*Number :* ' +number+'%0a%0a'
-  +'*Type :* ' +type+'%0a%0a'
-  +'*Date :* ' +date+'%0a%0a'
-  +'*Message :* ' +message+'%0a%0a'
+  const text =
+    '*Name:* ' + name + '\n\n' +
+    '*Number:* ' + number + '\n\n' +
+    '*Type:* ' + type + '\n\n' +
+    '*Date:* ' + date + '\n\n' +
+    '*Message:* ' + message;
 
-  window.open(url, '_blank').focus();
+  const url = 'https://wa.me/' + phonenumber + '?text=' + encodeURIComponent(text);
+
+  window.open(url, '_blank');
 }
 
 document.querySelector('.form').addEventListener('submit', function (e) {
   e.preventDefault();
   sendwhatsapp();
 });
-
