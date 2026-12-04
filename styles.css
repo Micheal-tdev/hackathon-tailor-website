@@ -527,11 +527,11 @@ section[id] {
 .hero {
   position: relative;
   overflow: hidden;
+  display: grid;
+  align-items: center;
+  min-height: min(85vh, 44rem);
   padding-block: clamp(3.5rem, 8vw, 6rem) clamp(6rem, 11vw, 8.5rem);
-  /* copper glow in the bottom-left corner, like the logo card */
-  background:
-    radial-gradient(120% 90% at 0% 100%, rgba(176, 100, 42, 0.5) 0%, rgba(176, 100, 42, 0) 60%),
-    var(--chocolate);
+  background: var(--chocolate-deep);   /* shows while the photo loads */
 }
 
 /* thin rounded frame, echoing the logo card */
@@ -542,14 +542,45 @@ section[id] {
   border: 1px solid rgba(251, 246, 240, 0.28);
   border-radius: 24px;
   pointer-events: none;
+  z-index: 2;
 }
 
-.hero-grid {
-  position: relative;
+/* One background photo, with the text sitting on top */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;   /* keeps heads in view when cropped */
+}
+
+/* Brown tint so the text stays easy to read on the photo */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
   z-index: 1;
-  display: grid;
-  gap: 2.5rem;
-  align-items: center;
+  background: linear-gradient(90deg,
+    rgba(59, 24, 15, 0.9) 0%,
+    rgba(59, 24, 15, 0.65) 50%,
+    rgba(59, 24, 15, 0.3) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+}
+
+.hero-text {
+  max-width: 36rem;
+}
+
+@media (max-width: 47.99rem) {
+  .hero-overlay {
+    background: linear-gradient(180deg,
+      rgba(59, 24, 15, 0.55) 0%,
+      rgba(59, 24, 15, 0.85) 100%);
+  }
 }
 
 .eyebrow {
@@ -580,24 +611,6 @@ section[id] {
 
 .hero .btn-row {
   margin-top: 2.25rem;
-}
-
-.hero-media {
-  width: 100%;
-  max-width: 28rem;
-  aspect-ratio: 4 / 3;
-  justify-self: center;
-}
-
-@media (min-width: 56rem) {
-  .hero-grid {
-    grid-template-columns: 1.1fr 0.9fr;
-    gap: 4rem;
-  }
-
-  .hero-media {
-    aspect-ratio: 4 / 5;
-  }
 }
 
 /* Three links that overlap the bottom edge of the hero */
@@ -1333,7 +1346,6 @@ section[id] {
 /* Photos fill their boxes and crop to fit */
 .fabric .ph,
 .tile .ph,
-.hero-media,
 .split-media {
   position: relative;
   padding: 0;
@@ -1342,7 +1354,6 @@ section[id] {
 
 .fabric .ph img,
 .tile .ph img,
-.hero-media img,
 .split-media img {
   position: absolute;
   inset: 0;
