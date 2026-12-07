@@ -23,3 +23,13 @@ document.querySelector('.form').addEventListener('submit', function (e) {
   e.preventDefault();
   sendwhatsapp();
 });
+
+// Close the mobile menu when a link inside it is tapped
+const navToggle = document.querySelector('#nav-toggle');
+const navLinks = document.querySelectorAll('.site-nav a');
+
+navLinks.forEach(function (link) {
+  link.addEventListener('click', function () {
+    navToggle.checked = false;
+  });
+});
