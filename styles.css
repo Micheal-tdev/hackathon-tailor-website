@@ -534,17 +534,6 @@ section[id] {
   background: var(--chocolate-deep);   /* shows while the photo loads */
 }
 
-/* thin rounded frame, echoing the logo card */
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: clamp(0.5rem, 1.5vw, 1.25rem);
-  border: 1px solid rgba(251, 246, 240, 0.28);
-  border-radius: 24px;
-  pointer-events: none;
-  z-index: 2;
-}
-
 /* One background photo, with the text sitting on top */
 .hero-bg {
   position: absolute;
@@ -561,9 +550,9 @@ section[id] {
   inset: 0;
   z-index: 1;
   background: linear-gradient(90deg,
-    rgba(59, 24, 15, 0.9) 0%,
-    rgba(59, 24, 15, 0.65) 50%,
-    rgba(59, 24, 15, 0.3) 100%);
+    rgba(59, 24, 15, 0.7) 0%,
+    rgba(59, 24, 15, 0.4) 50%,
+    rgba(59, 24, 15, 0.1) 100%);
 }
 
 .hero-content {
@@ -578,8 +567,8 @@ section[id] {
 @media (max-width: 47.99rem) {
   .hero-overlay {
     background: linear-gradient(180deg,
-      rgba(59, 24, 15, 0.55) 0%,
-      rgba(59, 24, 15, 0.85) 100%);
+      rgba(59, 24, 15, 0.4) 0%,
+      rgba(59, 24, 15, 0.7) 100%);
   }
 }
 
@@ -805,7 +794,7 @@ section[id] {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 0.75rem 1rem;
   padding-top: 1.25rem;
   border-top: 1px solid var(--line);
@@ -1363,4 +1352,50 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* Gallery: photos only */
+.gallery {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 48rem) {
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius);
+  background: var(--ph-bg);
+}
+
+.gallery-item img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* empty slot until a real photo is added */
+.gallery-item--empty {
+  display: grid;
+  place-items: center;
+  border: 1px dashed var(--ph-line);
+  color: var(--muted);
+}
+
+.gallery-item--empty .icon {
+  width: 3rem;
+  height: 3rem;
+  fill: none;
+  opacity: 0.8;
 }
